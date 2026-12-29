@@ -1095,12 +1095,12 @@ nav {
       font-size: 1rem;
       font-weight: 500;
       b {
-        color: rgba($color: $base-color, $alpha: 0.64);
+        color: rgba($color: $base-color, $alpha: 0.82);
         font-weight: 300;
       }
     }
     .team-page__profile-role {
-      color: rgba($color: $base-color, $alpha: 0.6);
+      color: rgba($color: $base-color, $alpha: 0.8);
       font-size: 0.82rem;
       b {
         padding: 0 3px;
@@ -1112,7 +1112,7 @@ nav {
       display: flex;
       flex-wrap: wrap;
       gap: 4px 8px;
-      color: rgba($color: $base-color, $alpha: 0.64);
+      color: rgba($color: $base-color, $alpha: 0.82);
       font-size: 0.64rem;
       letter-spacing: 0.03em;
       line-height: 1.4;
@@ -1224,16 +1224,11 @@ nav {
       i {
         width: 5px;
         height: 5px;
-        background-color: $color1;
-      }
-      &:nth-child(4n + 2) i {
-        background-color: $color2;
-      }
-      &:nth-child(4n + 3) i {
         background-color: $color3;
       }
-      &:nth-child(4n) i {
-        background-color: $color4;
+      &:nth-child(4n + 2) i,
+      &:nth-child(4n + 3) i {
+        background-color: #111827;
       }
     }
   }
@@ -1278,6 +1273,7 @@ nav {
   }
   .team-page__collaborators-list {
     display: grid;
+    align-items: start;
     gap: 10px;
     @include sm {
       grid-template-columns: repeat(2, minmax(0, 1fr));
