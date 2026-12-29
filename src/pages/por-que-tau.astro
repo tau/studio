@@ -25,7 +25,7 @@ const hypotheses = [
 >
   <main id="main" tabindex="-1" class="content why-tau-page">
     <section class="why-tau-page__intro" aria-labelledby="why-tau-title">
-      <p class="why-tau-page__eyebrow"><span></span> {content.eyebrow} <b>/ lore</b></p>
+      <p class="why-tau-page__eyebrow"><span></span> {content.eyebrow} <b>/ 05</b></p>
       <h1 id="why-tau-title">{content.title}<br /><em>{content.titleAccent}</em></h1>
       <p class="why-tau-page__lead">{content.lead}</p>
       <p class="why-tau-page__intro-text">{content.intro}</p>
@@ -45,7 +45,7 @@ const hypotheses = [
             </div>
             <h3>{hypothesis.title}</h3>
             <p class="why-tau-page__card-kicker">{hypothesis.kicker}</p>
-            <p class="why-tau-page__card-body">{hypothesis.body}</p>
+            <p class="why-tau-page__card-body" set:html={hypothesis.body}></p>
             <p class="why-tau-page__card-note">{hypothesis.note}</p>
           </article>
         ))}
@@ -65,9 +65,9 @@ const hypotheses = [
       <div id="why-tau-reveal-panel" class="why-tau-page__reveal-panel" hidden>
         <p class="why-tau-page__eyebrow"><span></span> {content.revealTitle}</p>
         <h2 id="why-tau-reveal-title">{content.revealTitle}</h2>
-        <p class="why-tau-page__reveal-body">{content.revealBody1}</p>
-        <p class="why-tau-page__reveal-body">{content.revealBody2}</p>
-        <p class="why-tau-page__reveal-body">{content.revealBody3}</p>
+        <p class="why-tau-page__reveal-body" set:html={content.revealBody1}></p>
+        <p class="why-tau-page__reveal-body" set:html={content.revealBody2}></p>
+        <p class="why-tau-page__reveal-body" set:html={content.revealBody3}></p>
         <p class="why-tau-page__reveal-note">{content.revealNote}</p>
         <div class="why-tau-page__reveal-actions">
           <Button class="why-tau-page__reveal-contact" href={localizedPagePath(locale, 'contact')} label={messages.contact.writeUs} />
@@ -252,6 +252,12 @@ const hypotheses = [
     color: rgba(17, 24, 39, 0.72);
     font-size: 0.9rem;
     line-height: 1.7;
+  }
+
+  .why-tau-page__card-body strong,
+  .why-tau-page__reveal-body strong {
+    color: #111827;
+    font-weight: 600;
   }
 
   .why-tau-page__card-note {

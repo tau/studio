@@ -222,42 +222,42 @@
   },
   "whyTau": {
     "metaTitle": "Por qué se llama Tau | Tau Studio",
-    "metaDescription": "Descubre por qué Tau Studio se llama Tau: de la letra fenicia Taw a los T’au de Warhammer 40.000, y su conexión con la identidad europea.",
-    "eyebrow": "Lore",
+    "metaDescription": "El origen del nombre de Tau Studio: la letra fenicia Taw, la referencia a los T’au de Warhammer 40.000 y la idea de círculo completo en matemáticas.",
+    "eyebrow": "Origen",
     "title": "Por qué se llama",
     "titleAccent": "Tau.",
-    "lead": "Tres referencias y el contexto del nombre.",
-    "intro": "No, no fue una reunión de marketing con post-its. Fue algo más raro: una letra antigua, una raza de ciencia ficción y una constante matemática se cruzaron en el mismo nombre.",
-    "hypothesesHeading": "Las tres hipótesis",
+    "lead": "Tres referencias que explican un mismo nombre.",
+    "intro": "El nombre de Tau Studio no nació de una sesión de branding, sino de la confluencia de tres referencias muy distintas: una letra antigua, un universo de ciencia ficción y una constante matemática.",
+    "hypothesesHeading": "Tres referencias, un nombre",
     "phoenician": {
       "number": "01",
       "title": "El fenicio Taw",
-      "kicker": "Antes de ser T, fue una marca",
-      "body": "En el alfabeto fenicio, la letra Taw era una cruz o una X: una marca. De ahí viene la letra griega Tau (Τ) y, por herencia, la T latina que usamos hoy. Tau Studio, literalmente, lleva una marca en el nombre.",
-      "note": "Fuente: historia del alfabeto."
+      "kicker": "Del alfabeto fenicio a la T latina",
+      "body": "En el alfabeto fenicio, la letra <strong>Taw</strong> adoptaba la forma de una cruz o de una X. De ella derivan la <strong>tau griega (Τ)</strong> y la <strong>T latina</strong> que utilizamos hoy. El nombre de Tau Studio conecta así con el origen mismo de la escritura.",
+      "note": "Referencia: historia del alfabeto fenicio."
     },
     "warhammer": {
       "number": "02",
       "title": "Los T’au",
-      "kicker": "Un guiño geek, no una afiliación",
-      "body": "Los T’au son una raza del universo de Warhammer 40.000: tecnológica, futurista y obsesionada con el Gran Bien. Nosotros también desarrollamos tecnología, aunque sin rifles de plasma.",
-      "note": "Sin afiliación oficial con Games Workshop."
+      "kicker": "Una referencia cultural, no una afiliación",
+      "body": "Los T’au son una de las facciones de Warhammer 40.000: una civilización tecnológicamente avanzada que actúa con un propósito colectivo, el <strong>Bien Supremo</strong>. Es un guiño cultural a la <strong>tecnología y a la colaboración</strong>, sin ninguna vinculación oficial con el juego.",
+      "note": "Warhammer 40.000 es una obra de Games Workshop. Sin afiliación oficial."
     },
     "math": {
       "number": "03",
       "title": "τ = 2π",
-      "kicker": "No medio círculo: el círculo completo",
-      "body": "Pi es media vuelta (π) y Tau la vuelta completa (τ = 2π). En Tau Studio buscamos lo mismo: cerrar el círculo y acompañar el proyecto de principio a fin, hasta completarlo.",
-      "note": "Una referencia matemática usada como metáfora."
+      "kicker": "El círculo completo, no la mitad",
+      "body": "Donde π representa media vuelta, <strong>τ = 2π representa una vuelta completa</strong>. En Tau Studio utilizamos esa idea como método de trabajo: acompañar cada proyecto <strong>desde el planteamiento inicial hasta su entrega final</strong>, cerrando el círculo completo.",
+      "note": "Una referencia matemática empleada como metáfora."
     },
-    "revealButton": "Revelar la verdad",
-    "revealedButton": "Ya la has visto",
-    "revealTitle": "La verdad",
-    "revealBody1": "El nombre viene de dos referencias reales. Por un lado, la Taw fenicia, que era una marca o una X y dio origen a la letra griega Tau (Τ) y, por herencia, a la T latina que usamos hoy.",
-    "revealBody2": "Por otro, el guiño a los T’au de Warhammer 40.000: una raza joven y tecnológicamente avanzada, obsesionada con el Bien Supremo (Greater Good), que busca unir especies bajo una misma causa.",
-    "revealBody3": "No fue una sola idea prefabricada: fue una mezcla de referencias históricas y culturales con un punto de identidad europea. Tau.",
-    "revealNote": "Si buscabas una sola razón, esta página no te la va a dar. Pero al menos ahora sabes que la T tiene una X escondida y que los T’au también tienen la culpa.",
+    "revealButton": "Ver la conclusión",
+    "revealedButton": "Conclusión visible",
+    "revealTitle": "El origen del nombre",
+    "revealBody1": "El nombre procede de dos referencias reales. La primera es la <strong>Taw fenicia</strong>, una letra con forma de cruz o X que dio origen a la <strong>tau griega (Τ)</strong> y, por herencia, a la <strong>T latina</strong>.",
+    "revealBody2": "La segunda es un homenaje a los <strong>T’au de Warhammer 40.000</strong>, una civilización tecnológica y cooperativa cuyo símbolo es el <strong>Bien Supremo</strong>. La coincidencia entre ambas referencias da al nombre su dimensión cultural.",
+    "revealBody3": "No hay una única explicación: Tau Studio surge de la suma de <strong>referencias históricas y culturales</strong> con una <strong>identidad europea propia</strong>. Tau.",
+    "revealNote": "Un nombre breve, tres orígenes distintos y una misma idea de fondo: llevar cada proyecto hasta el final.",
     "linkLabel": "¿Por qué Tau?",
-    "foundToast": "Has encontrado el lore de Tau."
+    "foundToast": "Has descubierto el origen del nombre de Tau Studio."
   }
 }

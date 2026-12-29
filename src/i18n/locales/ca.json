@@ -222,42 +222,42 @@
   },
   "whyTau": {
     "metaTitle": "Per què es diu Tau | Tau Studio",
-    "metaDescription": "Descobreix per què Tau Studio es diu Tau: de la lletra fenícia Taw als T'au de Warhammer 40.000, i el seu vincle amb la identitat europea.",
-    "eyebrow": "Lore",
+    "metaDescription": "L'origen del nom de Tau Studio: la lletra fenícia Taw, la referència als T'au de Warhammer 40.000 i la idea de cercle complet en matemàtiques.",
+    "eyebrow": "Origen",
     "title": "Per què es diu",
     "titleAccent": "Tau.",
-    "lead": "Tres referències i el context del nom.",
-    "intro": "No, no va ser una reunió de màrqueting amb post-its. Va ser més estrany: una lletra antiga, una raça de ciència-ficció i una constant matemàtica van coincidir en un mateix nom.",
-    "hypothesesHeading": "Les tres hipòtesis",
+    "lead": "Tres referències que expliquen un mateix nom.",
+    "intro": "El nom de Tau Studio no va néixer d'una sessió de branding, sinó de la confluència de tres referències molt diferents: una lletra antiga, un univers de ciència-ficció i una constant matemàtica.",
+    "hypothesesHeading": "Tres referències, un nom",
     "phoenician": {
       "number": "01",
       "title": "El Taw fenici",
-      "kicker": "Abans de ser T, era una marca",
-      "body": "A l'alfabet fenici, la lletra Taw era una creu o una X: una marca. D'aquí ve la lletra grega Tau (Τ) i, per herència, la T llatina que fem servir avui. Tau Studio porta literalment una marca al nom.",
-      "note": "Font: història de l'alfabet."
+      "kicker": "De l'alfabet fenici a la T llatina",
+      "body": "En l'alfabet fenici, la lletra <strong>Taw</strong> adoptava la forma d'una creu o d'una X. D'ella deriven la <strong>tau grega (Τ)</strong> i la <strong>T llatina</strong> que fem servir avui. El nom de Tau Studio connecta així amb l'origen mateix de l'escriptura.",
+      "note": "Referència: història de l'alfabet fenici."
     },
     "warhammer": {
       "number": "02",
       "title": "Els T'au",
-      "kicker": "Una picada d'ull geek, no una afiliació",
-      "body": "Els T'au són una raça de l'univers Warhammer 40.000: tecnològica, futurista i obsessionada amb el Gran Bé. Nosaltres també desenvolupem tecnologia, però sense rifles de plasma.",
-      "note": "Sense afiliació oficial amb Games Workshop."
+      "kicker": "Una referència cultural, no una afiliació",
+      "body": "Els T'au són una de les faccions de Warhammer 40.000: una civilització tecnològicament avançada que actua amb un propòsit col·lectiu, el <strong>Gran Bé</strong>. És un homenatge cultural a la <strong>tecnologia i a la col·laboració</strong>, sense cap vinculació oficial amb el joc.",
+      "note": "Warhammer 40.000 és una obra de Games Workshop. Sense afiliació oficial."
     },
     "math": {
       "number": "03",
       "title": "τ = 2π",
-      "kicker": "No mig cercle: el cercle complet",
-      "body": "Pi és mitja volta (π) i Tau la volta completa (τ = 2π). A Tau Studio busquem el mateix: tancar el cercle i acompanyar el projecte de principi a fi, fins a completar-lo.",
-      "note": "Una referència matemàtica usada com a metàfora."
+      "kicker": "El cercle complet, no la meitat",
+      "body": "On π representa mitja volta, <strong>τ = 2π representa una volta completa</strong>. A Tau Studio fem servir aquesta idea com a mètode de treball: acompanyar cada projecte <strong>des del plantejament inicial fins al lliurament final</strong>, tancant el cercle complet.",
+      "note": "Una referència matemàtica emprada com a metàfora."
     },
-    "revealButton": "Revelar la veritat",
-    "revealedButton": "Ja l'has vista",
-    "revealTitle": "La veritat",
-    "revealBody1": "El nom ve de dues referències reals. D'una banda, el Taw fenici, una marca o una X que va esdevenir la lletra grega Tau (Τ) i, per herència, la T llatina que fem servir avui.",
-    "revealBody2": "De l'altra, la picada d'ull als T'au de Warhammer 40.000: una raça jove i tecnològicament avançada, obsessionada amb el Gran Bé (Greater Good), que busca unir espècies sota una mateixa causa.",
-    "revealBody3": "No va ser una idea prefabricada: va ser una barreja de referències històriques i culturals amb un punt d'identitat europea. Tau.",
-    "revealNote": "Si buscàveu una sola raó, aquesta pàgina no us la donarà. Però almenys ara sabeu que la T amaga una X i que els T'au també tenen la culpa.",
+    "revealButton": "Veure la conclusió",
+    "revealedButton": "Conclusió visible",
+    "revealTitle": "L'origen del nom",
+    "revealBody1": "El nom procedeix de dues referències reals. La primera és la <strong>Taw fenícia</strong>, una lletra en forma de creu o X que va donar origen a la <strong>tau grega (Τ)</strong> i, per herència, a la <strong>T llatina</strong>.",
+    "revealBody2": "La segona és un homenatge als <strong>T'au de Warhammer 40.000</strong>, una civilització tecnològica i cooperativa el símbol de la qual és el <strong>Gran Bé</strong>. La coincidència entre totes dues referències dona al nom la seva dimensió cultural.",
+    "revealBody3": "No hi ha una única explicació: Tau Studio sorgeix de la suma de <strong>referències històriques i culturals</strong> amb una <strong>identitat europea pròpia</strong>. Tau.",
+    "revealNote": "Un nom breu, tres orígens diferents i una mateixa idea de fons: portar cada projecte fins al final.",
     "linkLabel": "Per què Tau?",
-    "foundToast": "Has trobat el lore de Tau."
+    "foundToast": "Has descobert l'origen del nom de Tau Studio."
   }
 }
